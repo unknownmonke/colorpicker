@@ -1,9 +1,9 @@
-## [0.1.0]
+## [0.3.0]
 
 ### Added
 
-- Colorpicker.
-- Imperative declaration of DOM elements in a single JS file.
+- Webpack configuration as a CommonJS module (`.cjs` extension).
+- Jest configuration and tests.
 
 ## [0.2.0]
 
@@ -11,9 +11,9 @@
 
 - State management system with a reactive publish-subscribe pattern for DOM elements.
 
-## [0.3.0]
+## [0.1.0]
 
 ### Added
 
-- Webpack configuration as a CommonJS module (`.cjs` extension).
-- Jest configuration and tests.
+- Colorpicker.
+- Imperative declaration of DOM elements in a single JS file.
