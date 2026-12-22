@@ -8,11 +8,10 @@ Simple HSV color picker in HTML.
     - Run `npm build`.
     - Execute `dist/index.html` in the browser.
 
-#
-### State & Interactions
+## State & Interactions
 
 The following graph modelizes the component's state management system.
 <br>
 All state variables are shown with their subscriptions and all actions towards a change in the state.
 
-<img src="interactions-graph.webp" alt="drawing" width="1000"/>
+<img src="interactions-graph.svg" alt="drawing" width="1500"/>
